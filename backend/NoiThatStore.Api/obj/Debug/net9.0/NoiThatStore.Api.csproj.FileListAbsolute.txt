@@ -359,3 +359,4 @@ D:\DoAn2\backend\_buildcheck_supplier3\NoiThatStore.Api.deps.json
 D:\DoAn2\backend\_buildcheck_supplier3\NoiThatStore.Api.runtimeconfig.json
 D:\DoAn2\backend\_buildcheck_supplier3\NoiThatStore.Api.dll
 D:\DoAn2\backend\_buildcheck_supplier3\NoiThatStore.Api.pdb
+D:\DoAn2\backend\NoiThatStore.Api\obj\Debug\net9.0\NoiThatStore.Api.sourcelink.json
